@@ -1,0 +1,13 @@
+[package]
+name = "rust_viewer_v0"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe         = "0.27"
+image          = { version = "0.25", default-features = false, features = ["png", "jpeg", "bmp", "gif"] }
+rfd            = "0.14"
+pdfium-render  = "0.8"
+ocrs           = "0.7"
+rten           = "0.9"   # doit correspondre à la version utilisée par ocrs 0.7
+rten-imageproc = "0.9"
